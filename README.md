@@ -8,7 +8,7 @@ Simple Claude tab manager.
 | Color | Meaning |
 |---|---|
 | Purple | Thinking |
-| Pale yellow | Finished. |
+| Butter yellow | Finished. |
 | Rust | Waiting for you: a permission or a question |
 | Grey | Idle |
 
