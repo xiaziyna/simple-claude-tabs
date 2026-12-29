@@ -47,5 +47,3 @@ Delete that file to stop it.
 
 Claude Code keeps a small status file for each open session in `~/.claude/sessions`. The strip reads those once a second and never changes them. It makes no network requests. Your labels, links and position are saved in `~/.config/claude-tabs/state.json`.
 Run the tests with `/usr/bin/python3 test_logic.py`.
-
-This is an unofficial project, not made by Anthropic.
