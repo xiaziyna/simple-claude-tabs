@@ -8,9 +8,9 @@ Simple Claude tab manager.
 | Color | Meaning |
 |---|---|
 | Purple | Thinking |
-| Pale yellow | Finished, and you haven't looked yet. Turns grey once you focus that terminal. |
+| Pale yellow | Finished. |
 | Rust | Waiting for you: a permission or a question |
-| Grey | Idle, nothing new |
+| Grey | Idle |
 
 ## Using it
 
